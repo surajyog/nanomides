@@ -1,0 +1,136 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    BOT CIVILIZATION PLATFORM                                 ║
+║                         QUICK REFERENCE                                      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 QUICK START (3 COMMANDS)                                                 │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+1. Get API Key: https://aistudio.google.com/app/apikey
+2. Configure:   cp .env.example .env  (then edit and add your key)
+3. Run:         docker-compose up -d
+
+Access: http://localhost:3000
+Login:  admin / admin123
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📋 DOCKER COMMANDS                                                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Start:          docker-compose up -d
+Stop:           docker-compose down
+Restart:        docker-compose restart
+Logs:           docker-compose logs -f
+Status:         docker-compose ps
+Health:         curl http://localhost:3000/api/health
+Rebuild:        docker-compose build --no-cache
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🎯 KEY FEATURES TO DEMO                                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+1. Bot Library       → Create & manage AI bots with unique personalities
+2. Task System       → Multi-bot collaboration on tasks
+3. Chatbot           → OpenClaw architecture (Planner + Operator)
+4. Training Lab      → AGI-style pattern learning (6 phases)
+5. WhatsApp          → Full AI features via WhatsApp
+6. Analytics         → Real-time insights and metrics
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🏗️ ARCHITECTURE HIGHLIGHTS                                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+OpenClaw Pattern:
+  • Action Planner (LLM brain)
+  • Operator Executor (execution hands)
+  • Memory System (persistent context)
+  • Tool Integration (web search, tasks)
+
+AGI Training Lab:
+  • 6 Phases: TEACH → ANALYZE → DEBATE → VERIFY → ASSESS → EXTRACT
+  • Pattern Learning (no text memorization)
+  • Web Verification (real facts only)
+  • Mastery Tracking (0-10 scoring)
+
+Multi-Bot System:
+  • Smart bot selection
+  • Batch processing
+  • API optimization
+  • Cost tracking
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🐛 TROUBLESHOOTING                                                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Port in use?        → Change port in docker-compose.yml
+API key error?      → Check .env file (no spaces around =)
+Container won't     → docker-compose logs -f
+  start?
+Database issues?    → rm -rf data/ && docker-compose up -d
+Need fresh start?   → docker-compose down -v && docker-compose up -d
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📚 DOCUMENTATION                                                             │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+README.md                  → Full project documentation
+DOCKER-SETUP.md            → Detailed Docker guide
+JUDGES-QUICK-START.md      → 5-minute demo guide
+DEPLOYMENT-CHECKLIST.md    → Complete deployment checklist
+.env.example               → Environment configuration template
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🔧 AUTOMATED SCRIPTS                                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Windows:    start-docker.bat
+Linux/Mac:  ./start-docker.sh
+
+These scripts:
+  ✓ Check Docker installation
+  ✓ Verify .env configuration
+  ✓ Build and start containers
+  ✓ Wait for startup
+  ✓ Open browser automatically
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 📊 SYSTEM REQUIREMENTS                                                       │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Docker:         Desktop (Win/Mac) or Engine (Linux)
+Docker Compose: v2.0+
+Disk Space:     2GB minimum
+Memory:         300-500MB runtime
+Port:           3000 (configurable)
+API Key:        Gemini (free tier works)
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🎓 FOR JUDGES                                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Setup Time:     5 minutes
+Demo Time:      10-15 minutes
+Key Innovation: AGI Training Lab + OpenClaw Chatbot
+Tech Stack:     Node.js, React, SQLite, Docker, Gemini 3 Pro
+Deployment:     One-command Docker setup
+
+Evaluation Points:
+  ✓ Innovation (AGI training, OpenClaw pattern)
+  ✓ Technical Excellence (clean architecture, Docker)
+  ✓ User Experience (intuitive UI, real-time feedback)
+  ✓ Scalability (batch processing, API optimization)
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ 🆘 SUPPORT                                                                   │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Logs:           docker-compose logs -f
+Health Check:   curl http://localhost:3000/api/health
+Container Shell: docker exec -it bot-civilization sh
+Reset All:      docker-compose down -v && rm -rf data/
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    Ready for Judges! 🎉                                      ║
+║              One-command deployment, zero hassle!                            ║
+╚══════════════════════════════════════════════════════════════════════════════╝

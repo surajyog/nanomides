@@ -1,0 +1,38 @@
+services:
+  bot-civilization:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bot-civilization
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - JWT_SECRET=${JWT_SECRET:-your-super-secret-jwt-key-change-this-in-production}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - SERPER_API_KEY=${SERPER_API_KEY:-}
+    volumes:
+      # Persist database and user data
+      - ./data:/app/data
+      - ./backend/data:/app/backend/data
+      # Persist WhatsApp session
+      - ./.wwebjs_cache:/app/.wwebjs_cache
+      - ./.wwebjs_auth:/app/.wwebjs_auth
+    networks:
+      - bot-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/api/health', (r) => {process.exit(r.statusCode === 200 ? 0 : 1)})"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  bot-network:
+    driver: bridge
+
+volumes:
+  bot-data:
+  bot-cache:
